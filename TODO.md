@@ -22,3 +22,6 @@
 
 ## 4) Levantar itens de boas praticas
 - incluir na wiki [Best Practices](https://github.com/luvizzz/SongTests/wiki/Best-Practices)
+
+## 5) GitHub
+- GitHub Bot: como configurar o Bot para reagir nos comentarios (shipit) e na mencao de revisores
