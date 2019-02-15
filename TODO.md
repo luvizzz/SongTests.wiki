@@ -17,6 +17,7 @@
 ### - Conectar via Rest Assured
 - Auth/OAUTH
 ### - Analisar quais endpoints estao disponiveis
+- https://developer.spotify.com/documentation/web-api/reference/search/search/
 ### - Implementar happy path de cada endpoint
 
 
